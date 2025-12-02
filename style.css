@@ -1,0 +1,150 @@
+html{
+    box-sizing: border-box;
+}
+
+*,
+::after,
+::before{
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: "Karla", sans-serif;
+}
+
+header{
+    background-color: #67595E;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color: #EED6D3;
+    padding-top: 10px;
+}
+
+header h2{
+    font-size: 16px;
+    font-weight: 900;
+}
+
+header h1{
+    font-size: 28px;
+    font-weight: 900;
+}
+
+header img{
+    display: block;
+    width: 80px;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+main h3{
+    padding-top: 25px;
+}
+
+main .gifs-check{
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+main button{
+    background-color: #67595E;
+    padding: 15px 35px;
+    font-size: 24px;
+    color: #EED6D3;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.emotion-radios{
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-top: 30px;
+}
+
+label{
+    font-size: 14px;
+    cursor: pointer;
+}
+
+input[type="radio"]{
+    cursor: pointer;
+}
+
+.radio{
+    border-bottom: 1px solid black;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.emotion-radios .radio:last-child{
+    border-bottom: none;
+}
+
+.gifs-check{
+    display: flex;
+    justify-content: center;
+}
+
+.highlight{
+    background-color: #fff0ee;
+    color: #bd301d;
+    font-weight: bold;
+    accent-color: #bd301d;
+}
+
+.modal{
+    width: 420px;
+    height: 490px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #EED6D3;
+    padding: 40px 20px;
+    display: none;
+}
+
+.inner-modal{
+    margin: 0 auto;
+}
+
+.inner-modal img{
+    max-width: 340px;
+    max-height: 420px;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    border-radius: 5px;
+}
+
+.close-modal-btn{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: transparent;
+    border: 2px solid #555;
+    color: #555;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 14px;
+}
+
+.close-modal-btn:hover{
+    color: white;
+    background-color: #bd301d;
+    border: 2px solid #bd301d;
+}
